@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.env
+
+# Snowflake / credentials - NEVER commit these
+*.pem
+*.key
+config.json
+credentials.json
+.snowsql/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large/generated data (optional - remove this line if you want the CSV tracked)
+# data/cleaned_sales_data.csv

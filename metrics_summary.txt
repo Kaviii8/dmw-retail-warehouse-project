@@ -1,0 +1,7 @@
+
+DATA MINING RESULTS SUMMARY
+============================
+Task 1 - Shipment Status Classification: Accuracy = 0.678
+Task 2 - Sales Forecast Regression:       RMSE = 464.02, R^2 = 0.275 (vs baseline RMSE 182.07)
+Task 3 - Order Profitability Classification: Accuracy = 0.933
+Task 4 - Buying Behavior Clustering:      k = 3, silhouette = 0.203
