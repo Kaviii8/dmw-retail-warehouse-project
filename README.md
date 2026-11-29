@@ -16,11 +16,11 @@ and downstream data mining (classification, regression, clustering, geo-visualiz
 - `figs/` — output charts from the data mining tasks
 
 ## Pipeline
-1. **Data Understanding & Quality** — see `reports/01_data_understanding_and_quality_report.md`
-2. **Cleaning & Feature Engineering** — `notebooks/02_cleaning_feature_engineering.py` → produces `data/cleaned_sales_data.csv`
-3. **Schema Design** — star schema, justified in `reports/03_schema_design.md`, diagrammed in `diagrams/03_er_diagram.mermaid`
-4. **Warehouse Implementation (Snowflake)** — `sql/04_snowflake_schema.sql` (DDL) then `sql/04_load_data_FIXED.sql` (staging → dimensions → fact load)
-5. **Data Mining** — `notebooks/05_data_mining.py` covering:
+1. **Data Understanding & Quality** - see `reports/01_data_understanding_and_quality_report.md`
+2. **Cleaning & Feature Engineering** - `notebooks/02_cleaning_feature_engineering.py` → produces `data/cleaned_sales_data.csv`
+3. **Schema Design** - star schema, justified in `reports/03_schema_design.md`, diagrammed in `diagrams/03_er_diagram.mermaid`
+4. **Warehouse Implementation (Snowflake)** - `sql/04_snowflake_schema.sql` (DDL) then `sql/04_load_data_FIXED.sql` (staging → dimensions → fact load)
+5. **Data Mining** - `notebooks/05_data_mining.py` covering:
    - Shipment status classification (Random Forest)
    - Sales forecast regression (Random Forest)
    - Order profitability classification (Random Forest)
